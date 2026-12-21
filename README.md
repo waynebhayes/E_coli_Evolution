@@ -1,4 +1,6 @@
 # E_coli_Evolution  (Still Updating)
+The most up-to-date models are in the `mds_models_and_retraining/` directory. These take significantly less time to train than the C files. More information can be found in `mds_models_and_retraining/README.md`
+
 **How to run:**    
 Step 1: download all files;  
 Step 2: run R;  
